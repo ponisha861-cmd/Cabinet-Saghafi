@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ponisha861-cmd.github.io/Cabinet-Saghafi/sitemap.xml
